@@ -1,3 +1,6 @@
+<div align="center">
+<img src="hacker-banner.png" width="100%">
+</div>
 # 🟢 LAZIZ-DEV
 
 ```bash
